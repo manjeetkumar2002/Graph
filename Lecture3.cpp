@@ -3,6 +3,7 @@
 #include<iostream>
 #include<queue>
 using namespace std;
+// problem 1 : BFS
 vector<int> BFSGraph(int V,vector<int> adj[]){
     queue<int> q;
     vector<bool> visited(V);
@@ -27,6 +28,7 @@ vector<int> BFSGraph(int V,vector<int> adj[]){
     }
     return result;
 }
+// problem 2 : DFS
 void DFS(int node,vector<int> adj[],vector<bool>&visited,vector<int>&result){
     visited[node] = true;
     result.push_back(node);
